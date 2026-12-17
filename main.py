@@ -1,3 +1,5 @@
+"""Funniest three-word production outage alert (gate: <=140 chars)."""
+
 import os
 
 ENTRY = "It Worked Yesterday (nobody touched anything, allegedly)"
